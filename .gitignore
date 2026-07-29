@@ -1,0 +1,13 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.db
+instance/
+static/uploads/
+media/dataset/
+media/dataset1/
+.env
+
+media/*.h5
+
+media/*.h5
